@@ -1,4 +1,5 @@
 import sqlite3
+import hmac, hashlib, base64, json, time
 from flask import Flask, render_template, request, redirect, session, url_for, g, send_file
 from functools import wraps
 from collections import defaultdict
@@ -9,6 +10,12 @@ from io import BytesIO
 
 app = Flask(__name__)
 app.secret_key = os.environ.get('SECRET_KEY', 'family-quiz-secret-key-change-in-production')
+app.config.update(SESSION_COOKIE_HTTPONLY=True, SESSION_COOKIE_SAMESITE='Lax',
+                  SESSION_COOKIE_SECURE=os.environ.get('FLASK_ENV') == 'production',
+                  PERMANENT_SESSION_LIFETIME=8 * 3600)
+SSO_SECRET = os.environ.get('PLATFORM_SSO_SECRET', '')
+ADMIN_PASSWORD = os.environ.get('ADMIN_PASSWORD', 'admin123')
+_used_jti = {}
 DATABASE = os.environ.get('DATABASE_PATH', 'quiz.db')
 PORT = int(os.environ.get('PORT', 5000))
 APP_URL = os.environ.get('APP_URL', None)
@@ -90,9 +97,9 @@ def init_db():
             UNIQUE(user_id, question_id)
         );
     """)
-    cur = db.execute("SELECT id FROM users WHERE username = ?", ('admin',))
-    if not cur.fetchone():
-        db.execute("INSERT INTO users (username, is_admin) VALUES (?, 1)", ('admin',))
+    for name in ('admin', 'SuperAdmin'):
+        if not db.execute("SELECT id FROM users WHERE username = ?", (name,)).fetchone():
+            db.execute("INSERT INTO users (username, is_admin) VALUES (?, 1)", (name,))
     db.commit()
     db.close()
 
@@ -150,7 +157,7 @@ def login():
                 db.commit()
                 user = db.execute("SELECT * FROM users WHERE username = ?", (username,)).fetchone()
 
-            expected_password = 'admin123' if user['is_admin'] else (username + '123')
+            expected_password = ADMIN_PASSWORD if user['is_admin'] else (username + '123')
 
             if password != expected_password:
                 error = 'Invalid password.'
@@ -165,6 +172,49 @@ def login():
         return render_template('login.html', error=error, app_url=get_app_url())
 
     return render_template('login.html', error=None, app_url=get_app_url())
+
+
+def verify_sso(token):
+    if not SSO_SECRET or not token or token.count('.') != 1:
+        return False
+    payload_b64, sig = token.split('.')
+    expected = base64.urlsafe_b64encode(
+        hmac.new(SSO_SECRET.encode(), payload_b64.encode(), hashlib.sha256).digest()).rstrip(b'=').decode()
+    if not hmac.compare_digest(sig, expected):
+        return False
+    try:
+        payload = json.loads(base64.urlsafe_b64decode(payload_b64 + '=' * (-len(payload_b64) % 4)))
+    except Exception:
+        return False
+    now = time.time()
+    if payload.get('exp', 0) < now or payload.get('target') not in ('familyquiz', 'quiz'):
+        return False
+    jti = payload.get('jti')
+    for k in [k for k, v in _used_jti.items() if v < now]:
+        del _used_jti[k]
+    if not jti or jti in _used_jti:
+        return False
+    _used_jti[jti] = payload['exp']
+    return True
+
+
+@app.route('/superadmin')
+def superadmin_sso():
+    # One-click SSO from the central Admin Portal: full admin rights, no password gate.
+    if not verify_sso(request.args.get('sso', '')):
+        return redirect(url_for('login'))
+    db = get_db()
+    user = db.execute("SELECT * FROM users WHERE username = 'SuperAdmin'").fetchone()
+    session.clear()
+    session.permanent = True
+    session.update(user_id=user['id'], username='SuperAdmin', is_admin=True, superadmin=True)
+    return redirect(url_for('admin_dashboard'))
+
+
+@app.route('/api/health')
+def health():
+    get_db().execute('SELECT 1')
+    return {'status': 'ok'}
 
 
 @app.route('/logout')
@@ -333,6 +383,7 @@ def add_question():
     return render_template('add_question.html', error=None)
 
 
+init_db()
+
 if __name__ == '__main__':
-    init_db()
     app.run(debug=os.environ.get('FLASK_ENV') != 'production', host='0.0.0.0', port=int(os.environ.get('PORT', 5000)))

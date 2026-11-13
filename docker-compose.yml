@@ -2,13 +2,27 @@ services:
   quiz:
     build: .
     container_name: family-quiz
-    ports:
-      - "5000:5000"
-    volumes:
-      - quiz_data:/app/data
+    restart: unless-stopped
+    env_file: .env
     environment:
       - FLASK_ENV=production
       - DATABASE_PATH=/app/data/quiz.db
+      - APP_URL=https://${QUIZ_HOST}
+    volumes:
+      - quiz_data:/app/data
+    networks: [web]
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=attendance_web
+      - traefik.http.routers.familyquiz.rule=Host(`${QUIZ_HOST}`)
+      - traefik.http.routers.familyquiz.entrypoints=websecure
+      - traefik.http.routers.familyquiz.tls.certresolver=letsencrypt
+      - traefik.http.services.familyquiz.loadbalancer.server.port=5000
 
 volumes:
   quiz_data:
+
+networks:
+  web:
+    name: attendance_web
+    external: true
