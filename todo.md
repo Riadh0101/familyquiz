@@ -17,4 +17,3 @@
 - [ ] A native speaker reads the Arabic and French questions
 - [ ] Write the first questions about our own family, with photos
 - [x] On GitHub, merged into `master`
-- [ ] Old leftovers `flask_output.txt` and `.playwright-mcp/`: delete or keep?
