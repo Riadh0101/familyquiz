@@ -16,6 +16,5 @@
 - [ ] SuperAdmin portal: press the quiz button once (same key and same ticket format are checked, the button itself is not)
 - [ ] A native speaker reads the Arabic and French questions
 - [ ] Write the first questions about our own family, with photos
-- [x] On GitHub, branch `redesign`
-- [ ] Owner decides: merge `redesign` into `master`
+- [x] On GitHub, merged into `master`
 - [ ] Old leftovers `flask_output.txt` and `.playwright-mcp/`: delete or keep?
