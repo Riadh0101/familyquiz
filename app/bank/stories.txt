@@ -1,0 +1,131 @@
+@stories
+1 Whose nose grows when he tells a lie? / من الذي يطول أنفه عندما يكذب؟ / Qui a le nez qui s'allonge quand il ment ?
+= Pinocchio / بينوكيو / Pinocchio
+- Aladdin / علاء الدين / Aladdin
+- Peter Pan / بيتر بان / Peter Pan
+- Shrek / شريك / Shrek
+1 Who lives in Aladdin's magic lamp? / من يسكن في مصباح علاء الدين السحري؟ / Qui habite dans la lampe magique d'Aladdin ?
+= A genie / جني / Un génie
+- A dragon / تنين / Un dragon
+- A mouse / فأر / Une souris
+- A king / ملك / Un roi
+1 What does Cinderella lose on the stairs? / ماذا تفقد سندريلا على الدرج؟ / Que perd Cendrillon dans l'escalier ?
+= Her shoe / حذاءها / Sa chaussure
+- Her crown / تاجها / Sa couronne
+- Her book / كتابها / Son livre
+- Her cat / قطتها / Son chat
+1 Which animal does Little Red Riding Hood meet? / أي حيوان تقابله ليلى ذات الرداء الأحمر؟ / Quel animal rencontre le Petit Chaperon rouge ?
+= A wolf / ذئب / Un loup
+- A bear / دب / Un ours
+- A lion / أسد / Un lion
+- A fox / ثعلب / Un renard
+1 How many dwarfs live with Snow White? / كم قزماً يعيش مع بياض الثلج؟ / Combien de nains vivent avec Blanche-Neige ?
+= 7
+- 5
+- 3
+- 10
+1 In "Tom and Jerry", what kind of animal is Jerry? / في "توم وجيري"، ما نوع الحيوان جيري؟ / Dans « Tom et Jerry », quel animal est Jerry ?
+= A mouse / فأر / Une souris
+- A cat / قط / Un chat
+- A dog / كلب / Un chien
+- A duck / بطة / Un canard
+1 Who wins the race in the famous fable? / من يفوز في السباق في الحكاية الشهيرة؟ / Qui gagne la course dans la célèbre fable ?
+= The tortoise / السلحفاة / La tortue
+- The hare / الأرنب / Le lièvre
+- The horse / الحصان / Le cheval
+- The snail / الحلزون / L'escargot
+1 What colour are the Smurfs? / ما لون السنافر؟ / De quelle couleur sont les Schtroumpfs ?
+= Blue / أزرق / Bleus
+- Green / أخضر / Verts
+- Yellow / أصفر / Jaunes
+- Red / أحمر / Rouges
+1 What does Winnie the Pooh love to eat? / ماذا يحب الدب ويني أن يأكل؟ / Que préfère manger Winnie l'ourson ?
+= Honey / العسل / Du miel
+- Fish / السمك / Du poisson
+- Pizza / البيتزا / De la pizza
+- Carrots / الجزر / Des carottes
+1 What magic power does Elsa have in "Frozen"? / ما قوة إلسا السحرية في فيلم "ملكة الثلج"؟ / Quel pouvoir a Elsa dans « La Reine des neiges » ?
+= Ice and snow / الجليد والثلج / La glace et la neige
+- Fire / النار / Le feu
+- Flying / الطيران / Voler
+- Being invisible / الاختفاء / L'invisibilité
+2 What was Sindbad's job? / ماذا كانت مهنة سندباد؟ / Quel était le métier de Sindbad ?
+= Sailor / بحّار / Marin
+- Baker / خبّاز / Boulanger
+- Doctor / طبيب / Médecin
+- Farmer / فلاح / Fermier
+2 How many thieves are in the story of Ali Baba? / كم لصّاً في قصة علي بابا؟ / Combien de voleurs y a-t-il dans l'histoire d'Ali Baba ?
+= 40
+- 7
+- 20
+- 100
+2 Which magic words open the cave for Ali Baba? / ما الكلمات السحرية التي تفتح المغارة لعلي بابا؟ / Quelle formule magique ouvre la caverne d'Ali Baba ?
+= Open, Sesame! / افتح يا سمسم! / Sésame, ouvre-toi !
+- Abracadabra! / أبراكادابرا! / Abracadabra !
+- Hello, cave! / مرحباً يا مغارة! / Bonjour, la caverne !
+- One, two, three! / واحد، اثنان، ثلاثة! / Un, deux, trois !
+2 Who tells the stories of "One Thousand and One Nights"? / من تروي حكايات "ألف ليلة وليلة"؟ / Qui raconte les histoires des « Mille et Une Nuits » ?
+= Scheherazade / شهرزاد / Shéhérazade
+- Cleopatra / كليوباترا / Cléopâtre
+- Jasmine / ياسمين / Jasmine
+- Zenobia / زنوبيا / Zénobie
+2 Which animals raise Mowgli in "The Jungle Book"? / أي حيوانات ربّت ماوكلي في "كتاب الأدغال"؟ / Quels animaux élèvent Mowgli dans « Le Livre de la jungle » ?
+= Wolves / الذئاب / Des loups
+- Monkeys / القرود / Des singes
+- Tigers / النمور / Des tigres
+- Elephants / الفيلة / Des éléphants
+2 What kind of fish is Nemo? / ما نوع السمكة نيمو؟ / Quelle sorte de poisson est Nemo ?
+= Clownfish / سمكة المهرج / Un poisson-clown
+- Shark / قرش / Un requin
+- Goldfish / سمكة ذهبية / Un poisson rouge
+- Tuna / تونة / Un thon
+2 What is the name of Simba's father in "The Lion King"? / ما اسم والد سيمبا في "الأسد الملك"؟ / Comment s'appelle le père de Simba dans « Le Roi lion » ?
+= Mufasa / موفاسا / Mufasa
+- Scar / سكار / Scar
+- Timon / تيمون / Timon
+- Zazu / زازو / Zazu
+2 In which fruit does SpongeBob live? / في أي فاكهة يسكن سبونج بوب؟ / Dans quel fruit habite Bob l'éponge ?
+= Pineapple / الأناناس / Un ananas
+- Orange / البرتقال / Une orange
+- Coconut / جوز الهند / Une noix de coco
+- Watermelon / البطيخ / Une pastèque
+2 What is the name of the cowboy in "Toy Story"? / ما اسم راعي البقر في "حكاية لعبة"؟ / Comment s'appelle le cow-boy de « Toy Story » ?
+= Woody / وودي / Woody
+- Buzz / باز / Buzz
+- Andy / آندي / Andy
+- Rex / ريكس / Rex
+2 What is Harry Potter's school called? / ما اسم مدرسة هاري بوتر؟ / Comment s'appelle l'école de Harry Potter ?
+= Hogwarts / هوغوورتس / Poudlard
+- Neverland / نيفرلاند / Le Pays imaginaire
+- Wonderland / بلاد العجائب / Le Pays des merveilles
+- Narnia / نارنيا / Narnia
+2 What is Sherlock Holmes's job? / ما مهنة شرلوك هولمز؟ / Quel est le métier de Sherlock Holmes ?
+= Detective / محقق / Détective
+- Teacher / معلم / Professeur
+- Pilot / طيار / Pilote
+- Cook / طباخ / Cuisinier
+3 Which flower does the Little Prince love? / أي زهرة يحبها الأمير الصغير؟ / Quelle fleur aime le Petit Prince ?
+= A rose / وردة / Une rose
+- A tulip / زنبقة / Une tulipe
+- A sunflower / دوّار الشمس / Un tournesol
+- A daisy / أقحوانة / Une marguerite
+3 Who wrote "Les Misérables"? / من كتب رواية "البؤساء"؟ / Qui a écrit « Les Misérables » ?
+= Victor Hugo / فيكتور هوغو / Victor Hugo
+- Jules Verne / جول فيرن / Jules Verne
+- Molière / موليير / Molière
+- Shakespeare / شكسبير / Shakespeare
+3 Who are the heroes of the old book "Kalila and Dimna"? / من هم أبطال كتاب "كليلة ودمنة"؟ / Qui sont les héros du vieux livre « Kalila et Dimna » ?
+= Animals / حيوانات / Des animaux
+- Pirates / قراصنة / Des pirates
+- Robots / روبوتات / Des robots
+- Princesses / أميرات / Des princesses
+3 What does Don Quixote think are giants? / ما الذي ظنّه دون كيشوت عمالقة؟ / Que prend Don Quichotte pour des géants ?
+= Windmills / طواحين الهواء / Des moulins à vent
+- Trees / الأشجار / Des arbres
+- Mountains / الجبال / Des montagnes
+- Horses / الخيول / Des chevaux
+3 In the novel, what kind of animal is Moby Dick? / في الرواية، ما نوع الحيوان موبي ديك؟ / Dans le roman, quel animal est Moby Dick ?
+= A white whale / حوت أبيض / Une baleine blanche
+- A shark / قرش / Un requin
+- An octopus / أخطبوط / Une pieuvre
+- A dolphin / دلفين / Un dauphin

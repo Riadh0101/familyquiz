@@ -1,0 +1,135 @@
+@world
+1 In which city is the Eiffel Tower? / في أي مدينة يقع برج إيفل؟ / Dans quelle ville se trouve la tour Eiffel ?
+= Paris / باريس / Paris
+- London / لندن / Londres
+- Rome / روما / Rome
+- Madrid / مدريد / Madrid
+1 In which country are the pyramids of Giza? / في أي بلد تقع أهرامات الجيزة؟ / Dans quel pays se trouvent les pyramides de Gizeh ?
+= Egypt / مصر / En Égypte
+- Mexico / المكسيك / Au Mexique
+- India / الهند / En Inde
+- Greece / اليونان / En Grèce
+1 What is the highest mountain in the world? / ما أعلى جبل في العالم؟ / Quelle est la plus haute montagne du monde ?
+= Everest / إيفرست / L'Everest
+- Mont Blanc / مون بلان / Le mont Blanc
+- Kilimanjaro / كليمنجارو / Le Kilimandjaro
+- Mount Fuji / جبل فوجي / Le mont Fuji
+! Its top is 8,849 metres above the sea. / ترتفع قمته 8849 متراً عن سطح البحر. / Son sommet est à 8 849 mètres d'altitude.
+1 In which country is the Great Wall? / في أي بلد يقع السور العظيم؟ / Dans quel pays se trouve la Grande Muraille ?
+= China / الصين / En Chine
+- Japan / اليابان / Au Japon
+- Russia / روسيا / En Russie
+- Turkey / تركيا / En Turquie
+1 Which continent is the coldest? / ما أبرد قارة؟ / Quel est le continent le plus froid ?
+= Antarctica / القارة القطبية الجنوبية / L'Antarctique
+- Europe / أوروبا / L'Europe
+- Asia / آسيا / L'Asie
+- Africa / أفريقيا / L'Afrique
+1 Which big river flows through Egypt? / أي نهر كبير يمر في مصر؟ / Quel grand fleuve traverse l'Égypte ?
+= The Nile / النيل / Le Nil
+- The Amazon / الأمازون / L'Amazone
+- The Danube / الدانوب / Le Danube
+- The Euphrates / الفرات / L'Euphrate
+1 Which country looks like a boot on the map? / أي بلد يشبه الحذاء الطويل على الخريطة؟ / Quel pays ressemble à une botte sur la carte ?
+= Italy / إيطاليا / L'Italie
+- France / فرنسا / La France
+- Spain / إسبانيا / L'Espagne
+- Germany / ألمانيا / L'Allemagne
+1 In which city is Burj Khalifa? / في أي مدينة يقع برج خليفة؟ / Dans quelle ville se trouve Burj Khalifa ?
+= Dubai / دبي / Dubaï
+- Doha / الدوحة / Doha
+- Riyadh / الرياض / Riyad
+- Cairo / القاهرة / Le Caire
+! It is 828 metres high. / يبلغ ارتفاعه 828 متراً. / Il mesure 828 mètres.
+2 What is the biggest ocean? / ما أكبر محيط في العالم؟ / Quel est le plus grand océan ?
+= Pacific Ocean / المحيط الهادئ / L'océan Pacifique
+- Atlantic Ocean / المحيط الأطلسي / L'océan Atlantique
+- Indian Ocean / المحيط الهندي / L'océan Indien
+- Arctic Ocean / المحيط المتجمد الشمالي / L'océan Arctique
+! It is bigger than all the land on Earth together. / هو أكبر من كل اليابسة على الأرض مجتمعة. / Il est plus grand que toutes les terres réunies.
+2 What is the biggest country in the world by area? / ما أكبر دولة في العالم من حيث المساحة؟ / Quel est le plus grand pays du monde en superficie ?
+= Russia / روسيا / La Russie
+- Canada / كندا / Le Canada
+- China / الصين / La Chine
+- United States / الولايات المتحدة / Les États-Unis
+2 What is the smallest country in the world? / ما أصغر دولة في العالم؟ / Quel est le plus petit pays du monde ?
+= Vatican City / الفاتيكان / Le Vatican
+- Monaco / موناكو / Monaco
+- Malta / مالطا / Malte
+- Maldives / المالديف / Les Maldives
+! You can walk around it in less than one hour. / يمكنك المشي حوله في أقل من ساعة. / On peut en faire le tour à pied en moins d'une heure.
+2 What is the biggest hot desert in the world? / ما أكبر صحراء حارة في العالم؟ / Quel est le plus grand désert chaud du monde ?
+= The Sahara / الصحراء الكبرى / Le Sahara
+- The Gobi / صحراء غوبي / Le désert de Gobi
+- The Kalahari / صحراء كالاهاري / Le Kalahari
+- The Atacama / صحراء أتاكاما / L'Atacama
+2 Which country gave the Statue of Liberty to the USA? / أي دولة أهدت تمثال الحرية إلى أمريكا؟ / Quel pays a offert la statue de la Liberté aux États-Unis ?
+= France / فرنسا / La France
+- England / إنجلترا / L'Angleterre
+- Italy / إيطاليا / L'Italie
+- Spain / إسبانيا / L'Espagne
+2 In which country is the old rose-coloured city of Petra? / في أي بلد تقع مدينة البتراء الوردية؟ / Dans quel pays se trouve la cité rose de Pétra ?
+= Jordan / الأردن / En Jordanie
+- Lebanon / لبنان / Au Liban
+- Iraq / العراق / En Irak
+- Tunisia / تونس / En Tunisie
+2 Which sea lies between Europe and Africa? / أي بحر يقع بين أوروبا وأفريقيا؟ / Quelle mer sépare l'Europe de l'Afrique ?
+= Mediterranean Sea / البحر الأبيض المتوسط / La mer Méditerranée
+- Red Sea / البحر الأحمر / La mer Rouge
+- Black Sea / البحر الأسود / La mer Noire
+- Dead Sea / البحر الميت / La mer Morte
+2 In which country is the Taj Mahal? / في أي بلد يقع تاج محل؟ / Dans quel pays se trouve le Taj Mahal ?
+= India / الهند / En Inde
+- Pakistan / باكستان / Au Pakistan
+- Iran / إيران / En Iran
+- Thailand / تايلاند / En Thaïlande
+2 Which big city lies on two continents? / أي مدينة كبيرة تقع على قارتين؟ / Quelle grande ville se trouve sur deux continents ?
+= Istanbul / إسطنبول / Istanbul
+- Cairo / القاهرة / Le Caire
+- Athens / أثينا / Athènes
+- Moscow / موسكو / Moscou
+! One side is in Europe, the other side in Asia. / جانب منها في أوروبا والآخر في آسيا. / Un côté est en Europe, l'autre en Asie.
+2 Where is the lowest land on Earth? / أين تقع أخفض بقعة على اليابسة؟ / Où se trouve l'endroit le plus bas des terres émergées ?
+= By the Dead Sea / عند البحر الميت / Au bord de la mer Morte
+- By the Red Sea / عند البحر الأحمر / Au bord de la mer Rouge
+- In the Sahara / في الصحراء الكبرى / Dans le Sahara
+- In the Netherlands / في هولندا / Aux Pays-Bas
+! The shore is more than 430 metres below sea level. / الشاطئ أخفض من سطح البحر بأكثر من 430 متراً. / Le rivage est à plus de 430 mètres sous le niveau de la mer.
+2 What is the biggest island in the world? / ما أكبر جزيرة في العالم؟ / Quelle est la plus grande île du monde ?
+= Greenland / غرينلاند / Le Groenland
+- Madagascar / مدغشقر / Madagascar
+- Iceland / آيسلندا / L'Islande
+- Sicily / صقلية / La Sicile
+3 In which country is Machu Picchu? / في أي بلد تقع ماتشو بيتشو؟ / Dans quel pays se trouve le Machu Picchu ?
+= Peru / بيرو / Au Pérou
+- Mexico / المكسيك / Au Mexique
+- Chile / تشيلي / Au Chili
+- Brazil / البرازيل / Au Brésil
+3 What is the deepest lake in the world? / ما أعمق بحيرة في العالم؟ / Quel est le lac le plus profond du monde ?
+= Lake Baikal / بحيرة بايكال / Le lac Baïkal
+- Lake Victoria / بحيرة فيكتوريا / Le lac Victoria
+- Lake Geneva / بحيرة جنيف / Le lac Léman
+- Lake Chad / بحيرة تشاد / Le lac Tchad
+3 Which country has the most time zones? / أي دولة لديها أكبر عدد من المناطق الزمنية؟ / Quel pays a le plus de fuseaux horaires ?
+= France / فرنسا / La France
+- Russia / روسيا / La Russie
+- United States / الولايات المتحدة / Les États-Unis
+- China / الصين / La Chine
+! Because of its islands and lands around the world. / بسبب جزرها وأراضيها المنتشرة حول العالم. / Grâce à ses territoires partout dans le monde.
+3 Which African country has the most people? / أي دولة أفريقية هي الأكثر سكاناً؟ / Quel pays d'Afrique est le plus peuplé ?
+= Nigeria / نيجيريا / Le Nigeria
+- Egypt / مصر / L'Égypte
+- Ethiopia / إثيوبيا / L'Éthiopie
+- South Africa / جنوب أفريقيا / L'Afrique du Sud
+3 Which strait separates Morocco and Spain? / أي مضيق يفصل بين المغرب وإسبانيا؟ / Quel détroit sépare le Maroc de l'Espagne ?
+= Gibraltar / مضيق جبل طارق / Gibraltar
+- Bosphorus / البوسفور / Le Bosphore
+- Hormuz / هرمز / Ormuz
+- Bab el-Mandeb / باب المندب / Bab el-Mandeb
+! The name comes from Tariq ibn Ziyad: "Jabal Tariq". / الاسم نسبة إلى طارق بن زياد. / Le nom vient de Tariq ibn Ziyad : « Djebel Tariq ».
+3 Which country has the most islands? / أي دولة لديها أكبر عدد من الجزر؟ / Quel pays possède le plus d'îles ?
+= Sweden / السويد / La Suède
+- Indonesia / إندونيسيا / L'Indonésie
+- Greece / اليونان / La Grèce
+- Philippines / الفلبين / Les Philippines
+! More than 200,000, and people live on fewer than 1,000 of them. / أكثر من 200 ألف جزيرة، وأقل من ألف منها مأهولة. / Plus de 200 000, dont moins de 1 000 sont habitées.

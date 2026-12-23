@@ -1,0 +1,124 @@
+@riddles
+1 What gets wetter the more it dries you? / ما الشيء الذي يزداد بللاً كلما جفّفك أكثر؟ / Plus elle te sèche, plus elle est mouillée. Qu'est-ce que c'est ?
+= A towel / المنشفة / La serviette
+- The Sun / الشمس / Le soleil
+- An umbrella / المظلة / Le parapluie
+- Soap / الصابون / Le savon
+1 It has teeth but it cannot bite. What is it? / له أسنان ولا يعض. ما هو؟ / Il a des dents mais ne mord pas. Qu'est-ce que c'est ?
+= A comb / المشط / Le peigne
+- A dog / الكلب / Le chien
+- A shoe / الحذاء / La chaussure
+- A spoon / الملعقة / La cuillère
+1 It follows you in the sun and leaves you in the dark. What is it? / يتبعك في الشمس ويتركك في الظلام. ما هو؟ / Elle te suit au soleil et te quitte dans le noir. Qu'est-ce que c'est ?
+= Your shadow / ظلّك / Ton ombre
+- Your hat / قبعتك / Ton chapeau
+- A bird / طائر / Un oiseau
+- The wind / الريح / Le vent
+1 What must you break before you can cook it? / ما الشيء الذي يجب أن تكسره قبل أن تطبخه؟ / Que faut-il casser avant de le cuisiner ?
+= An egg / البيضة / Un œuf
+- A tomato / الطماطم / Une tomate
+- Rice / الأرز / Du riz
+- A fish / السمكة / Un poisson
+1 It runs but it has no legs. What is it? / يجري وليس له رجلان. ما هو؟ / Elle court mais n'a pas de jambes. Qu'est-ce que c'est ?
+= Water / الماء / L'eau
+- A chair / الكرسي / La chaise
+- A stone / الحجر / La pierre
+- A horse / الحصان / Le cheval
+1 It goes through the window and does not break it. What is it? / يدخل من زجاج النافذة ولا يكسره. ما هو؟ / Elle traverse la vitre sans la casser. Qu'est-ce que c'est ?
+= Light / الضوء / La lumière
+- A ball / الكرة / Une balle
+- A bird / الطائر / Un oiseau
+- A stone / الحجر / Une pierre
+1 Which weighs more: 1 kg of iron or 1 kg of cotton? / أيهما أثقل: كيلوغرام حديد أم كيلوغرام قطن؟ / Qu'est-ce qui est le plus lourd : 1 kg de fer ou 1 kg de coton ?
+= They weigh the same / لهما الوزن نفسه / C'est pareil
+- The iron / الحديد / Le fer
+- The cotton / القطن / Le coton
+- It depends on the weather / حسب الطقس / Ça dépend de la météo
+1 If yesterday was Monday, what day is tomorrow? / إذا كان أمس الاثنين، فما هو يوم غد؟ / Si hier c'était lundi, quel jour serons-nous demain ?
+= Wednesday / الأربعاء / Mercredi
+- Tuesday / الثلاثاء / Mardi
+- Thursday / الخميس / Jeudi
+- Sunday / الأحد / Dimanche
+2 The more you take away, the bigger it gets. What is it? / كلما أخذت منها كبرت. ما هي؟ / Plus on en enlève, plus il devient grand. Qu'est-ce que c'est ?
+= A hole / الحفرة / Un trou
+- A cake / الكعكة / Un gâteau
+- A mountain / الجبل / Une montagne
+- A treasure / الكنز / Un trésor
+2 It goes up and never comes down. What is it? / يرتفع ولا ينزل أبداً. ما هو؟ / Il monte et ne redescend jamais. Qu'est-ce que c'est ?
+= Your age / عمرك / Ton âge
+- A ball / الكرة / Un ballon
+- A lift / المصعد / Un ascenseur
+- The Sun / الشمس / Le soleil
+2 It breaks when you say its name. What is it? / ينكسر عندما تنطق اسمه. ما هو؟ / Il se brise quand on dit son nom. Qu'est-ce que c'est ?
+= Silence / الصمت / Le silence
+- Glass / الزجاج / Le verre
+- A mirror / المرآة / Le miroir
+- An egg / البيض / L'œuf
+2 It belongs to you, but other people use it more than you. What is it? / شيء لك، لكن الآخرين يستعملونه أكثر منك. ما هو؟ / Il est à toi, mais les autres s'en servent plus que toi. Qu'est-ce que c'est ?
+= Your name / اسمك / Ton nom
+- Your bed / سريرك / Ton lit
+- Your comb / مشطك / Ton peigne
+- Your nose / أنفك / Ton nez
+2 It is full of holes but it still holds water. What is it? / مليئة بالثقوب ومع ذلك تحمل الماء. ما هي؟ / Elle est pleine de trous mais elle retient l'eau. Qu'est-ce que c'est ?
+= A sponge / الإسفنجة / Une éponge
+- A bucket / الدلو / Un seau
+- A bottle / الزجاجة / Une bouteille
+- A plate / الطبق / Une assiette
+2 It has cities without houses and rivers without water. What is it? / فيها مدن بلا بيوت وأنهار بلا ماء. ما هي؟ / Elle a des villes sans maisons et des rivières sans eau. Qu'est-ce que c'est ?
+= A map / الخريطة / Une carte
+- A forest / الغابة / Une forêt
+- The Moon / القمر / La Lune
+- A school / المدرسة / Une école
+2 If you have it, you want to share it. If you share it, you lose it. What is it? / إذا كان عندك أردت أن تشاركه، وإذا شاركته فقدته. ما هو؟ / Quand on l'a, on veut le partager. Quand on le partage, on ne l'a plus. Qu'est-ce que c'est ?
+= A secret / السر / Un secret
+- A cake / الكعك / Un gâteau
+- Love / الحب / L'amour
+- A cold / الزكام / Un rhume
+2 It travels around the world but stays in its corner. What is it? / يسافر حول العالم ويبقى في زاويته. ما هو؟ / Il voyage autour du monde en restant dans son coin. Qu'est-ce que c'est ?
+= A postage stamp / الطابع البريدي / Un timbre
+- A pilot / الطيار / Un pilote
+- The wind / الريح / Le vent
+- A cat / القط / Un chat
+2 It is light as a feather, but nobody can hold it for long. What is it? / خفيف كالريشة، لكن لا أحد يستطيع حبسه طويلاً. ما هو؟ / Il est léger comme une plume, mais personne ne peut le retenir longtemps. Qu'est-ce que c'est ?
+= Your breath / نَفَسك / Ton souffle
+- Hair / الشعر / Un cheveu
+- Paper / الورق / Un papier
+- A balloon / البالون / Un ballon
+2 How many months have 28 days? / كم شهراً فيه 28 يوماً؟ / Combien de mois ont 28 jours ?
+= All 12 / كل الأشهر (12) / Tous (12)
+- 1
+- 2
+- 6
+! Every month has at least 28 days. / كل شهر فيه 28 يوماً على الأقل. / Chaque mois a au moins 28 jours.
+2 In a race you pass the person in second place. Which place are you in now? / في سباق تجاوزتَ صاحب المركز الثاني. في أي مركز أنت الآن؟ / Dans une course, tu dépasses le deuxième. À quelle place es-tu ?
+= Second / الثاني / Deuxième
+- First / الأول / Premier
+- Third / الثالث / Troisième
+- Last / الأخير / Dernier
+2 Sami's mother has three children: Nana, Nina and...? / أم سامي لها ثلاثة أولاد: نانا ونينا و...؟ / La mère de Sami a trois enfants : Nana, Nina et... ?
+= Sami / سامي / Sami
+- Nora / نورا / Nora
+- Nunu / نونو / Nounou
+- Nadia / نادية / Nadia
+3 A farmer has 17 sheep. All but 9 run away. How many are left? / لدى فلاح 17 خروفاً، هربت كلها إلا 9. كم بقي عنده؟ / Un fermier a 17 moutons. Tous s'enfuient sauf 9. Combien en reste-t-il ?
+= 9
+- 8
+- 17
+- 0
+3 Two fathers and two sons eat three eggs. Everybody eats one whole egg. How many people are there? / أبَوان وابنان أكلوا ثلاث بيضات، وكل واحد أكل بيضة كاملة. كم عددهم؟ / Deux pères et deux fils mangent trois œufs, un chacun. Combien sont-ils ?
+= 3
+- 4
+- 2
+- 6
+! A grandfather, his son and his grandson. / الجد وابنه وحفيده. / Un grand-père, son fils et son petit-fils.
+3 A rooster lays an egg on top of a roof. On which side does it fall? / باض ديك بيضة فوق سطح مائل. على أي جهة تسقط؟ / Un coq pond un œuf sur un toit. De quel côté tombe-t-il ?
+= Roosters don't lay eggs / الديك لا يبيض / Un coq ne pond pas
+- Left / اليسار / À gauche
+- Right / اليمين / À droite
+- It stays on top / تبقى في الأعلى / Il reste en haut
+3 5 machines make 5 toys in 5 minutes. How long do 100 machines need for 100 toys? / 5 آلات تصنع 5 ألعاب في 5 دقائق. كم تحتاج 100 آلة لصنع 100 لعبة؟ / 5 machines font 5 jouets en 5 minutes. Combien de temps faut-il à 100 machines pour 100 jouets ?
+= 5 minutes / 5 دقائق / 5 minutes
+- 100 minutes / 100 دقيقة / 100 minutes
+- 20 minutes / 20 دقيقة / 20 minutes
+- 1 minute / دقيقة واحدة / 1 minute
+! Each machine makes one toy in 5 minutes. / كل آلة تصنع لعبة واحدة في 5 دقائق. / Chaque machine fait un jouet en 5 minutes.

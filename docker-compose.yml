@@ -5,8 +5,8 @@ services:
     restart: unless-stopped
     env_file: .env
     environment:
-      - FLASK_ENV=production
-      - DATABASE_PATH=/app/data/quiz.db
+      - QUIZ_ENV=production
+      - DATA_DIR=/app/data
       - APP_URL=https://${QUIZ_HOST}
     volumes:
       - quiz_data:/app/data

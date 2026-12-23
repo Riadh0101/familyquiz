@@ -1,9 +1,10 @@
-__pycache__
-*.pyc
-*.pyo
+.git
 .env
-quiz.db
+.playwright-mcp
+data
+tests
+**/__pycache__
+*.pyc
+*.md
 flask_output.txt
-flask_error.txt
-*_test_output.txt
-*_test_error.txt
+backup.sh

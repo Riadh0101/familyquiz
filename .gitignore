@@ -3,6 +3,7 @@ __pycache__/
 *.pyo
 .env
 quiz.db
+data/
 flask_output.txt
 flask_error.txt
 *_test_output.txt

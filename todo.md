@@ -1,37 +1,20 @@
-# Family Quiz App - Todo
+# Basira Family Quiz: todo
 
-## Completed
-- [x] Project structure (app.py, templates/, static/)
-- [x] SQLite database schema (users, questions, answers)
-- [x] Login page with username + password auth
-- [x] Auto-registration for new users
-- [x] Admin login (admin / admin123)
-- [x] Quiz page with unanswered questions
-- [x] Users view their answers and total score
-- [x] Admin dashboard with leaderboard
-- [x] Admin can add questions (3 options + scores)
-- [x] Answer details view grouped by user (accordion)
-- [x] Leaderboard with ranks, progress bars, and stats
-- [x] Docker support (Dockerfile, docker-compose.yml, .dockerignore)
-- [x] Favicon (emoji house icon)
-- [x] Bootstrap Icons across all pages
-- [x] Enhanced UI: gradients, animations, modern cards
-- [x] Admin: delete questions (with confirm dialog)
-- [x] Admin: Manage Questions tab
-- [x] Enhanced dashboard: stat cards, progress bars, tabs
-- [x] Quit button in navbar (styled logout)
-- [x] Visual score badges (high/low/zero)
-- [x] QR code on login page — scan to open app
-- [x] Auto-detect local network IP for QR URL
-- [x] `/qr` route serving QR code PNG
-- [x] Configurable via `PORT` and `APP_URL` env vars
+## Done (23/12/2026)
+- [x] Review of the old app, four decisions by the owner (see plan.md)
+- [x] Question bank in English, Arabic and French
+- [x] Live game (TV and phones, or phones only), play alone, quiz of the day, ranking
+- [x] Admin area: family questions with photos, switch questions off, players
+- [x] Rule tests (32) and browser tests (TV, phones, 15 players, three languages)
+- [x] Backup, new version live, checked at the live address
+- [x] Daily backup, tested with a restore
+- [x] Old version saved as a file, tested that it starts
+- [x] Names stay next to their pictures when languages are mixed
 
-## Planned / Expandable
-- [ ] Admin edit user answers
-- [ ] CSV/JSON export of results
-- [ ] Email or shareable link for invite
-- [ ] Category tags for questions
-- [ ] Timed quizzes
-- [ ] Password change for users
-- [ ] Question editing
-- [ ] Pagination for large datasets
+## Open
+- [ ] Play one evening on real phones and the real TV, and write down what is not good
+- [ ] SuperAdmin portal: press the quiz button once (same key and same ticket format are checked, the button itself is not)
+- [ ] A native speaker reads the Arabic and French questions
+- [ ] Write the first questions about our own family, with photos
+- [ ] Owner decides: commit and push to GitHub (now only on this server)
+- [ ] Old leftovers `flask_output.txt` and `.playwright-mcp/`: delete or keep?

@@ -1,0 +1,23 @@
+# level | answer | min | max | step | unit en / ar / fr | question en / ar / fr
+2|330|50|800|5|m / م / m|How high is the Eiffel Tower? / كم يبلغ ارتفاع برج إيفل؟ / Quelle est la hauteur de la tour Eiffel ?
+2|828|200|1500|2|m / م / m|How high is Burj Khalifa? / كم يبلغ ارتفاع برج خليفة؟ / Quelle est la hauteur de Burj Khalifa ?
+2|193|50|350|1||How many countries are members of the United Nations? / كم عدد الدول الأعضاء في الأمم المتحدة؟ / Combien de pays sont membres de l'ONU ?
+1|30|5|80|1|m / م / m|How long can a blue whale grow, about? / كم متراً قد يبلغ طول الحوت الأزرق تقريباً؟ / Quelle longueur peut atteindre une baleine bleue, environ ?
+2|384000|50000|900000|2000|km / كم / km|How far is the Moon from Earth, on average? / كم يبعد القمر عن الأرض في المتوسط؟ / À quelle distance de la Terre se trouve la Lune, en moyenne ?
+2|2007|1990|2020|1||In which year did the first iPhone come out? / في أي سنة صدر أول هاتف آيفون؟ / En quelle année est sorti le premier iPhone ?
+2|1969|1930|2010|1||In which year did a human first walk on the Moon? / في أي سنة مشى الإنسان على القمر لأول مرة؟ / En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?
+1|88|30|160|1||How many keys does a normal piano have? / كم مفتاحاً في البيانو العادي؟ / Combien de touches a un piano classique ?
+2|100000|10000|250000|1000||How many times does your heart beat in one day, about? / كم مرة ينبض قلبك في اليوم تقريباً؟ / Combien de fois ton cœur bat-il en un jour, environ ?
+2|8849|3000|15000|50|m / م / m|How high is Mount Everest? / كم يبلغ ارتفاع جبل إيفرست؟ / Quelle est l'altitude de l'Everest ?
+3|5500|500|15000|100|°C|How hot is the surface of the Sun, about? / كم تبلغ حرارة سطح الشمس تقريباً؟ / Quelle est la température à la surface du Soleil, environ ?
+1|52|20|90|1||How many weeks are in one year? / كم أسبوعاً في السنة؟ / Combien de semaines y a-t-il dans une année ?
+3|21196|1000|50000|100|km / كم / km|How long is the Great Wall of China, all parts together? / كم يبلغ طول سور الصين العظيم بكل أجزائه؟ / Quelle est la longueur totale de la Grande Muraille de Chine ?
+2|6650|1000|15000|50|km / كم / km|How long is the river Nile, about? / كم يبلغ طول نهر النيل تقريباً؟ / Quelle est la longueur du Nil, environ ?
+1|6000|500|15000|100|kg / كغ / kg|How much can a big African elephant weigh, about? / كم قد يزن الفيل الأفريقي الكبير تقريباً؟ / Combien peut peser un grand éléphant d'Afrique, environ ?
+1|1400|100|5000|50|g / غ / g|How heavy is an ostrich egg, about? / كم تزن بيضة النعامة تقريباً؟ / Combien pèse un œuf d'autruche, environ ?
+2|122|80|160|1|years / سنة / ans|How old was the oldest person ever known? / كم بلغ عمر أكبر معمّر معروف في التاريخ؟ / Quel âge avait la personne la plus âgée jamais connue ?
+3|1235|100|4000|5|km/h / كم/س / km/h|How fast does sound travel in the air, about? / ما سرعة الصوت في الهواء تقريباً؟ / À quelle vitesse le son voyage-t-il dans l'air, environ ?
+1|900|100|2500|10|km/h / كم/س / km/h|How fast does a big passenger plane fly, about? / ما سرعة طائرة الركاب الكبيرة تقريباً؟ / À quelle vitesse vole un gros avion de ligne, environ ?
+3|344|50|1500|2|km / كم / km|How far is Paris from London, in a straight line? / كم تبعد باريس عن لندن بخط مستقيم؟ / Quelle est la distance entre Paris et Londres à vol d'oiseau ?
+3|10935|1000|25000|100|m / م / m|How deep is the deepest place in the ocean, about? / كم يبلغ عمق أعمق نقطة في المحيط تقريباً؟ / Quelle est la profondeur du point le plus profond de l'océan, environ ?
+3|7000|200|20000|100||How many languages are spoken in the world, about? / كم لغة يتحدثها الناس في العالم تقريباً؟ / Combien de langues parle-t-on dans le monde, environ ?

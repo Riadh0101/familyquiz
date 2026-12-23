@@ -1,0 +1,132 @@
+@science
+1 How many planets go around our Sun? / كم كوكباً يدور حول شمسنا؟ / Combien de planètes tournent autour du Soleil ?
+= 8
+- 7
+- 9
+- 12
+1 Which planet is called the red planet? / أي كوكب يُسمّى الكوكب الأحمر؟ / Quelle planète appelle-t-on la planète rouge ?
+= Mars / المريخ / Mars
+- Venus / الزهرة / Vénus
+- Jupiter / المشتري / Jupiter
+- Neptune / نبتون / Neptune
+1 What is frozen water called? / ماذا نسمي الماء المتجمد؟ / Comment appelle-t-on l'eau gelée ?
+= Ice / جليد / La glace
+- Steam / بخار / La vapeur
+- Cloud / سحاب / Le nuage
+- Salt / ملح / Le sel
+1 Which gas do we need to breathe? / أي غاز نحتاجه للتنفس؟ / De quel gaz avons-nous besoin pour respirer ?
+= Oxygen / الأكسجين / L'oxygène
+- Helium / الهيليوم / L'hélium
+- Hydrogen / الهيدروجين / L'hydrogène
+- Smoke / الدخان / La fumée
+1 How many colours do we usually count in a rainbow? / كم لوناً نعدّ عادةً في قوس قزح؟ / Combien de couleurs compte-t-on d'habitude dans l'arc-en-ciel ?
+= 7
+- 3
+- 5
+- 10
+1 Which planet is famous for its big rings? / أي كوكب مشهور بحلقاته الكبيرة؟ / Quelle planète est célèbre pour ses grands anneaux ?
+= Saturn / زحل / Saturne
+- Earth / الأرض / La Terre
+- Mars / المريخ / Mars
+- Mercury / عطارد / Mercure
+1 What do we use to look at the stars? / ماذا نستعمل لرؤية النجوم عن قرب؟ / Qu'utilise-t-on pour observer les étoiles ?
+= Telescope / تلسكوب / Un télescope
+- Microscope / مجهر / Un microscope
+- Thermometer / ميزان حرارة / Un thermomètre
+- Compass / بوصلة / Une boussole
+1 Which force pulls things down to the ground? / أي قوة تجذب الأشياء إلى الأرض؟ / Quelle force attire les objets vers le sol ?
+= Gravity / الجاذبية / La gravité
+- Wind / الريح / Le vent
+- Electricity / الكهرباء / L'électricité
+- Heat / الحرارة / La chaleur
+1 What do plants need from the Sun to grow? / ماذا تحتاج النباتات من الشمس لتنمو؟ / De quoi les plantes ont-elles besoin du Soleil pour pousser ?
+= Light / الضوء / De la lumière
+- Sound / الصوت / Du son
+- Sand / الرمل / Du sable
+- Wind / الريح / Du vent
+2 At sea level, at what temperature does water boil? / عند أي درجة حرارة يغلي الماء عند مستوى البحر؟ / Au niveau de la mer, à quelle température l'eau bout-elle ?
+= 100 °C
+- 50 °C
+- 80 °C
+- 200 °C
+! On top of Everest it boils at about 70 °C. / على قمة إيفرست يغلي عند نحو 70 درجة. / Au sommet de l'Everest, elle bout vers 70 °C.
+2 What is the biggest planet of our solar system? / ما أكبر كوكب في مجموعتنا الشمسية؟ / Quelle est la plus grande planète du système solaire ?
+= Jupiter / المشتري / Jupiter
+- Saturn / زحل / Saturne
+- Earth / الأرض / La Terre
+- Neptune / نبتون / Neptune
+2 Which star is the closest to Earth? / ما أقرب نجم إلى الأرض؟ / Quelle est l'étoile la plus proche de la Terre ?
+= The Sun / الشمس / Le Soleil
+- The Pole Star / نجم القطب / L'étoile Polaire
+- Sirius / الشعرى اليمانية / Sirius
+- The Moon / القمر / La Lune
+! Yes, the Sun is a star! / نعم، الشمس نجم! / Eh oui, le Soleil est une étoile !
+2 What is the biggest organ of the human body? / ما أكبر عضو في جسم الإنسان؟ / Quel est le plus grand organe du corps humain ?
+= The skin / الجلد / La peau
+- The heart / القلب / Le cœur
+- The brain / الدماغ / Le cerveau
+- The liver / الكبد / Le foie
+2 What is the hardest natural material? / ما أقسى مادة طبيعية معروفة؟ / Quel est le matériau naturel le plus dur ?
+= Diamond / الألماس / Le diamant
+- Iron / الحديد / Le fer
+- Gold / الذهب / L'or
+- Marble / الرخام / Le marbre
+2 Who was the first person to walk on the Moon? / من أول إنسان مشى على القمر؟ / Qui a marché le premier sur la Lune ?
+= Neil Armstrong / نيل أرمسترونغ / Neil Armstrong
+- Yuri Gagarin / يوري غاغارين / Youri Gagarine
+- Buzz Aldrin / باز ألدرين / Buzz Aldrin
+- Albert Einstein / ألبرت أينشتاين / Albert Einstein
+! It was in July 1969. / كان ذلك في يوليو 1969. / C'était en juillet 1969.
+2 Where is the longest bone in your body? / أين يوجد أطول عظم في جسمك؟ / Où se trouve l'os le plus long du corps ?
+= In the thigh / في الفخذ / Dans la cuisse
+- In the arm / في الذراع / Dans le bras
+- In the back / في الظهر / Dans le dos
+- In the foot / في القدم / Dans le pied
+2 How many teeth can an adult have, wisdom teeth included? / كم سنّاً يمكن أن تكون للبالغ مع أضراس العقل؟ / Combien de dents un adulte peut-il avoir, dents de sagesse comprises ?
+= 32
+- 20
+- 28
+- 40
+2 Which blood cells fight germs? / أي خلايا في الدم تحارب الجراثيم؟ / Quelles cellules du sang combattent les microbes ?
+= White blood cells / خلايا الدم البيضاء / Les globules blancs
+- Red blood cells / خلايا الدم الحمراء / Les globules rouges
+- Nerve cells / الخلايا العصبية / Les cellules nerveuses
+- Bone cells / خلايا العظام / Les cellules des os
+3 How many bones does an adult have? / كم عظمة في جسم الإنسان البالغ؟ / Combien d'os a un adulte ?
+= 206
+- 106
+- 306
+- 412
+! A baby is born with more, and some grow together later. / يولد الطفل بعدد أكبر ثم يلتحم بعضها لاحقاً. / Un bébé en a davantage, puis certains se soudent.
+3 How long does sunlight take to reach Earth? / كم يستغرق ضوء الشمس ليصل إلى الأرض؟ / Combien de temps met la lumière du Soleil pour arriver sur Terre ?
+= About 8 minutes / نحو 8 دقائق / Environ 8 minutes
+- 1 second / ثانية واحدة / 1 seconde
+- About 1 hour / نحو ساعة / Environ 1 heure
+- 1 day / يوم واحد / 1 jour
+3 Which gas is the biggest part of the air? / أي غاز يشكل أكبر جزء من الهواء؟ / Quel gaz est le plus présent dans l'air ?
+= Nitrogen / النيتروجين / L'azote
+- Oxygen / الأكسجين / L'oxygène
+- Carbon dioxide / ثاني أكسيد الكربون / Le dioxyde de carbone
+- Helium / الهيليوم / L'hélium
+! About 78 out of 100 parts. / نحو 78 بالمئة. / Environ 78 %.
+3 Which metal is liquid at room temperature? / أي معدن يكون سائلاً في درجة حرارة الغرفة؟ / Quel métal est liquide à température ambiante ?
+= Mercury / الزئبق / Le mercure
+- Silver / الفضة / L'argent
+- Lead / الرصاص / Le plomb
+- Copper / النحاس / Le cuivre
+3 Which planet is the hottest? / ما أشد الكواكب حرارة؟ / Quelle est la planète la plus chaude ?
+= Venus / الزهرة / Vénus
+- Mercury / عطارد / Mercure
+- Mars / المريخ / Mars
+- Jupiter / المشتري / Jupiter
+! Its thick clouds keep the heat in: about 465 °C. / تحبس غيومها الكثيفة الحرارة: نحو 465 درجة. / Son atmosphère épaisse garde la chaleur : environ 465 °C.
+3 "Au" is the sign for which metal? / إلى أي معدن يشير الرمز "Au"؟ / Quel métal a pour symbole « Au » ?
+= Gold / الذهب / L'or
+- Silver / الفضة / L'argent
+- Aluminium / الألومنيوم / L'aluminium
+- Copper / النحاس / Le cuivre
+3 Which planet spins lying on its side? / أي كوكب يدور وهو مائل على جنبه؟ / Quelle planète tourne couchée sur le côté ?
+= Uranus / أورانوس / Uranus
+- Mars / المريخ / Mars
+- Saturn / زحل / Saturne
+- Venus / الزهرة / Vénus

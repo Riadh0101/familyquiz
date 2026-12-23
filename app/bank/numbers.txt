@@ -1,0 +1,88 @@
+@numbers
+1 How many days are in one week? / كم يوماً في الأسبوع؟ / Combien de jours y a-t-il dans une semaine ?
+= 7
+- 5
+- 6
+- 10
+1 How many sides does a triangle have? / كم ضلعاً للمثلث؟ / Combien de côtés a un triangle ?
+= 3
+- 4
+- 5
+- 2
+1 How many minutes are in one hour? / كم دقيقة في الساعة؟ / Combien de minutes y a-t-il dans une heure ?
+= 60
+- 30
+- 100
+- 24
+1 How many is one dozen? / كم تساوي الدزينة؟ / Combien fait une douzaine ?
+= 12
+- 10
+- 6
+- 20
+1 How many minutes are in a quarter of an hour? / كم دقيقة في ربع الساعة؟ / Combien de minutes y a-t-il dans un quart d'heure ?
+= 15
+- 10
+- 25
+- 40
+2 Which number comes next: 2, 4, 8, 16...? / ما العدد التالي: 2، 4، 8، 16...؟ / Quel nombre vient ensuite : 2, 4, 8, 16... ?
+= 32
+- 18
+- 20
+- 24
+2 Which number comes next: 1, 4, 9, 16...? / ما العدد التالي: 1، 4، 9، 16...؟ / Quel nombre vient ensuite : 1, 4, 9, 16... ?
+= 25
+- 20
+- 23
+- 32
+2 How many days are in a leap year? / كم يوماً في السنة الكبيسة؟ / Combien de jours a une année bissextile ?
+= 366
+- 365
+- 364
+- 360
+2 How many sides does a hexagon have? / كم ضلعاً للشكل السداسي؟ / Combien de côtés a un hexagone ?
+= 6
+- 5
+- 7
+- 8
+! Bees build their honeycomb with hexagons. / يبني النحل خلاياه على شكل سداسي. / Les abeilles construisent des alvéoles hexagonales.
+2 How many degrees are in a right angle? / كم درجة في الزاوية القائمة؟ / Combien de degrés mesure un angle droit ?
+= 90
+- 45
+- 180
+- 60
+2 Which number does the Roman letter X stand for? / أي عدد يمثله الرقم الروماني X؟ / Quel nombre représente la lettre romaine X ?
+= 10
+- 5
+- 50
+- 100
+3 Which number comes next: 1, 1, 2, 3, 5, 8...? / ما العدد التالي: 1، 1، 2، 3، 5، 8...؟ / Quel nombre vient ensuite : 1, 1, 2, 3, 5, 8... ?
+= 13
+- 10
+- 11
+- 16
+! Each number is the sum of the two before it. / كل عدد هو مجموع العددين اللذين قبله. / Chaque nombre est la somme des deux précédents.
+3 Add all the numbers from 1 to 10. How much is it? / ما مجموع الأعداد من 1 إلى 10؟ / Quelle est la somme des nombres de 1 à 10 ?
+= 55
+- 45
+- 50
+- 100
+3 How many seconds are in one hour? / كم ثانية في الساعة؟ / Combien de secondes y a-t-il dans une heure ?
+= 3600
+- 600
+- 1200
+- 6000
+3 How many edges does a cube have? / كم حرفاً (حافة) للمكعب؟ / Combien d'arêtes a un cube ?
+= 12
+- 6
+- 8
+- 10
+3 Which of these is a prime number? / أي من هذه الأعداد عدد أولي؟ / Lequel de ces nombres est premier ?
+= 17
+- 15
+- 21
+- 27
+3 A shirt costs 20. Today it is 25% cheaper. How much is it now? / سعر القميص 20، واليوم عليه تخفيض 25%. كم سعره الآن؟ / Une chemise coûte 20. Aujourd'hui, elle est à −25 %. Combien coûte-t-elle ?
+= 15
+- 5
+- 10
+- 16

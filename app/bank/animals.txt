@@ -1,0 +1,142 @@
+@animals
+1 Which animal is the tallest in the world? / ما أطول حيوان في العالم؟ / Quel est l'animal le plus haut du monde ?
+= Giraffe / الزرافة / La girafe
+- Elephant / الفيل / L'éléphant
+- Camel / الجمل / Le chameau
+- Horse / الحصان / Le cheval
+! A giraffe can be more than 5 metres tall. / يمكن أن يتجاوز طول الزرافة خمسة أمتار. / Une girafe peut mesurer plus de 5 mètres.
+1 How many legs does a spider have? / كم رجلاً للعنكبوت؟ / Combien de pattes a une araignée ?
+= 8
+- 6
+- 10
+- 4
+! Insects have 6 legs, so a spider is not an insect. / للحشرات ست أرجل، لذلك العنكبوت ليس حشرة. / Les insectes ont 6 pattes : l'araignée n'est donc pas un insecte.
+1 What do bees make? / ماذا يصنع النحل؟ / Que fabriquent les abeilles ?
+= Honey / العسل / Du miel
+- Milk / الحليب / Du lait
+- Silk / الحرير / De la soie
+- Wool / الصوف / De la laine
+! One bee makes only a small drop of honey in its whole life. / تصنع النحلة الواحدة قطرات قليلة من العسل طوال حياتها. / Une abeille ne produit que quelques gouttes de miel dans toute sa vie.
+1 What is a baby dog called? / ماذا نسمي صغير الكلب؟ / Comment s'appelle le petit du chien ?
+= Puppy / جرو / Le chiot
+- Kitten / هريرة / Le chaton
+- Calf / عجل / Le veau
+- Chick / كتكوت / Le poussin
+1 Which animal has a trunk? / أي حيوان له خرطوم؟ / Quel animal a une trompe ?
+= Elephant / الفيل / L'éléphant
+- Lion / الأسد / Le lion
+- Monkey / القرد / Le singe
+- Bear / الدب / L'ours
+! An elephant uses its trunk to smell, drink and pick things up. / يستعمل الفيل خرطومه للشم والشرب والتقاط الأشياء. / L'éléphant utilise sa trompe pour sentir, boire et attraper des objets.
+1 Which of these birds cannot fly? / أي طائر من هذه الطيور لا يطير؟ / Lequel de ces oiseaux ne peut pas voler ?
+= Penguin / البطريق / Le manchot
+- Eagle / النسر / L'aigle
+- Pigeon / الحمامة / Le pigeon
+- Parrot / الببغاء / Le perroquet
+! Penguins cannot fly, but they are very fast swimmers. / البطريق لا يطير لكنه سبّاح سريع جداً. / Le manchot ne vole pas, mais il nage très vite.
+1 What does a caterpillar become? / إلى ماذا تتحول اليرقة (الدودة الصغيرة)؟ / Que devient une chenille ?
+= A butterfly / فراشة / Un papillon
+- A bee / نحلة / Une abeille
+- A spider / عنكبوت / Une araignée
+- A snail / حلزون / Un escargot
+1 Which animal can change its colour? / أي حيوان يغيّر لونه؟ / Quel animal peut changer de couleur ?
+= Chameleon / الحرباء / Le caméléon
+- Rabbit / الأرنب / Le lapin
+- Turtle / السلحفاة / La tortue
+- Crocodile / التمساح / Le crocodile
+1 Where do wild kangaroos live? / أين يعيش الكنغر في البرية؟ / Où vivent les kangourous sauvages ?
+= Australia / أستراليا / En Australie
+- Africa / أفريقيا / En Afrique
+- Europe / أوروبا / En Europe
+- Canada / كندا / Au Canada
+! A baby kangaroo stays in its mother's pouch. / يبقى صغير الكنغر في جيب أمه. / Le bébé kangourou reste dans la poche de sa mère.
+1 Which animal is called "the ship of the desert"? / أي حيوان يُسمّى "سفينة الصحراء"؟ / Quel animal appelle-t-on « le vaisseau du désert » ?
+= Camel / الجمل / Le chameau
+- Horse / الحصان / Le cheval
+- Donkey / الحمار / L'âne
+- Goat / الماعز / La chèvre
+! The hump stores fat, not water. / يخزّن السنام الدهون وليس الماء. / La bosse contient de la graisse, pas de l'eau.
+2 Which land animal runs the fastest? / ما أسرع حيوان على اليابسة؟ / Quel est l'animal terrestre le plus rapide ?
+= Cheetah / الفهد / Le guépard
+- Lion / الأسد / Le lion
+- Horse / الحصان / Le cheval
+- Gazelle / الغزال / La gazelle
+! It can run at about 100 km/h, but only for a short time. / يركض بسرعة نحو 100 كم في الساعة، لكن لوقت قصير فقط. / Il court à environ 100 km/h, mais pas longtemps.
+2 What is the biggest animal on Earth? / ما أكبر حيوان على وجه الأرض؟ / Quel est le plus gros animal de la planète ?
+= Blue whale / الحوت الأزرق / La baleine bleue
+- Elephant / الفيل / L'éléphant
+- Great white shark / القرش الأبيض / Le grand requin blanc
+- Hippo / فرس النهر / L'hippopotame
+! Its tongue alone can weigh as much as an elephant. / لسانه وحده قد يزن مثل وزن فيل. / Sa langue seule peut peser autant qu'un éléphant.
+2 How many hearts does an octopus have? / كم قلباً للأخطبوط؟ / Combien de cœurs a une pieuvre ?
+= 3
+- 1
+- 2
+- 8
+! It also has blue blood. / ودمه أزرق أيضاً. / Et son sang est bleu.
+2 What do giant pandas eat most of the time? / ماذا تأكل الباندا العملاقة معظم الوقت؟ / Que mange surtout le panda géant ?
+= Bamboo / الخيزران / Du bambou
+- Fish / السمك / Du poisson
+- Bananas / الموز / Des bananes
+- Honey / العسل / Du miel
+! A panda can eat for more than 10 hours a day. / قد تأكل الباندا أكثر من عشر ساعات في اليوم. / Un panda peut manger plus de 10 heures par jour.
+2 Which of these sea animals is not a fish? / أي من هذه الحيوانات البحرية ليس سمكة؟ / Lequel de ces animaux marins n'est pas un poisson ?
+= Dolphin / الدلفين / Le dauphin
+- Shark / القرش / Le requin
+- Tuna / التونة / Le thon
+- Salmon / السلمون / Le saumon
+! The dolphin is a mammal: it breathes air and feeds milk to its babies. / الدلفين حيوان ثديي: يتنفس الهواء ويُرضع صغاره. / Le dauphin est un mammifère : il respire de l'air et allaite ses petits.
+2 Which mammal can really fly? / أي حيوان ثديي يستطيع الطيران حقاً؟ / Quel mammifère sait vraiment voler ?
+= Bat / الخفاش / La chauve-souris
+- Flying squirrel / السنجاب الطائر / L'écureuil volant
+- Monkey / القرد / Le singe
+- Cat / القط / Le chat
+! The "flying" squirrel only glides from tree to tree. / السنجاب "الطائر" ينزلق في الهواء فقط من شجرة إلى أخرى. / L'écureuil « volant » plane seulement d'arbre en arbre.
+2 What is the biggest bird in the world? / ما أكبر طائر في العالم؟ / Quel est le plus grand oiseau du monde ?
+= Ostrich / النعامة / L'autruche
+- Eagle / النسر / L'aigle
+- Swan / البجعة / Le cygne
+- Flamingo / الفلامنغو / Le flamant rose
+! Its egg weighs about as much as 24 chicken eggs. / تزن بيضتها ما يعادل نحو 24 بيضة دجاج. / Son œuf pèse autant qu'environ 24 œufs de poule.
+2 Which of these birds is the smallest? / أي طائر من هذه الطيور هو الأصغر؟ / Lequel de ces oiseaux est le plus petit ?
+= Hummingbird / الطائر الطنّان / Le colibri
+- Sparrow / العصفور الدوري / Le moineau
+- Canary / الكناري / Le canari
+- Swallow / السنونو / L'hirondelle
+! It can fly backwards. / ويستطيع الطيران إلى الخلف. / Il peut voler en marche arrière.
+2 How does a bat find its way in the dark? / كيف يعرف الخفاش طريقه في الظلام؟ / Comment la chauve-souris se repère-t-elle dans le noir ?
+= With the echo of its voice / بصدى صوته / Avec l'écho de ses cris
+- With its big eyes / بعينيه الكبيرتين / Avec ses grands yeux
+- With its nose / بأنفه / Avec son nez
+- With the stars / بالنجوم / Avec les étoiles
+3 How many parts does a cow's stomach have? / من كم حجرة تتكون معدة البقرة؟ / Combien de poches a l'estomac d'une vache ?
+= 4
+- 1
+- 2
+- 7
+3 What colour is a polar bear's skin under its fur? / ما لون جلد الدب القطبي تحت فروه؟ / De quelle couleur est la peau de l'ours polaire sous sa fourrure ?
+= Black / أسود / Noire
+- White / أبيض / Blanche
+- Pink / وردي / Rose
+- Brown / بني / Marron
+3 In which animal does the male carry the babies? / عند أي حيوان يحمل الذكر الصغار في بطنه؟ / Chez quel animal est-ce le mâle qui porte les petits ?
+= Seahorse / فرس البحر / L'hippocampe
+- Dolphin / الدلفين / Le dauphin
+- Kangaroo / الكنغر / Le kangourou
+- Octopus / الأخطبوط / La pieuvre
+3 Which animal has fingerprints very similar to ours? / أي حيوان بصمات أصابعه تشبه بصماتنا كثيراً؟ / Quel animal a des empreintes digitales très proches des nôtres ?
+= Koala / الكوالا / Le koala
+- Cat / القط / Le chat
+- Rabbit / الأرنب / Le lapin
+- Penguin / البطريق / Le manchot
+3 What does a snake use to "smell" the air? / بماذا "يشمّ" الثعبان الهواء؟ / Avec quoi le serpent « sent »-t-il l'air ?
+= Its tongue / بلسانه / Sa langue
+- Its tail / بذيله / Sa queue
+- Its teeth / بأسنانه / Ses dents
+- Its skin / بجلده / Sa peau
+3 Which land animal is pregnant the longest? / أي حيوان بري له أطول مدة حمل؟ / Quel animal terrestre a la grossesse la plus longue ?
+= Elephant / الفيل / L'éléphant
+- Giraffe / الزرافة / La girafe
+- Horse / الحصان / La jument
+- Bear / الدب / L'ourse
+! About 22 months, almost two years. / نحو 22 شهراً، أي ما يقارب السنتين. / Environ 22 mois, presque deux ans.

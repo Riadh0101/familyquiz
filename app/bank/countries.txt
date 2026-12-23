@@ -1,0 +1,66 @@
+# code|flag level|region|country en / ar / fr|capital level|capital en / ar / fr   (capital "-" = no capital question)
+sa|1|arab|Saudi Arabia / السعودية / Arabie saoudite|1|Riyadh / الرياض / Riyad
+ae|2|arab|United Arab Emirates / الإمارات / Émirats arabes unis|2|Abu Dhabi / أبوظبي / Abou Dabi
+qa|2|arab|Qatar / قطر / Qatar|2|Doha / الدوحة / Doha
+kw|2|arab|Kuwait / الكويت / Koweït|2|Kuwait City / مدينة الكويت / Koweït
+bh|2|arab|Bahrain / البحرين / Bahreïn|3|Manama / المنامة / Manama
+om|3|arab|Oman / عُمان / Oman|2|Muscat / مسقط / Mascate
+ye|3|arab|Yemen / اليمن / Yémen|3|Sana'a / صنعاء / Sanaa
+iq|2|arab|Iraq / العراق / Irak|2|Baghdad / بغداد / Bagdad
+jo|2|arab|Jordan / الأردن / Jordanie|2|Amman / عمّان / Amman
+lb|1|arab|Lebanon / لبنان / Liban|1|Beirut / بيروت / Beyrouth
+ps|1|arab|Palestine / فلسطين / Palestine|1|-
+eg|1|arab|Egypt / مصر / Égypte|1|Cairo / القاهرة / Le Caire
+sd|3|arab|Sudan / السودان / Soudan|3|Khartoum / الخرطوم / Khartoum
+ly|3|arab|Libya / ليبيا / Libye|2|Tripoli / طرابلس / Tripoli
+tn|1|arab|Tunisia / تونس / Tunisie|1|Tunis / تونس العاصمة / Tunis
+dz|1|arab|Algeria / الجزائر / Algérie|1|Algiers / الجزائر العاصمة / Alger
+ma|1|arab|Morocco / المغرب / Maroc|1|Rabat / الرباط / Rabat
+mr|3|arab|Mauritania / موريتانيا / Mauritanie|3|Nouakchott / نواكشوط / Nouakchott
+so|3|arab|Somalia / الصومال / Somalie|3|Mogadishu / مقديشو / Mogadiscio
+fr|1|europe|France / فرنسا / France|1|Paris / باريس / Paris
+de|1|europe|Germany / ألمانيا / Allemagne|1|Berlin / برلين / Berlin
+it|1|europe|Italy / إيطاليا / Italie|1|Rome / روما / Rome
+es|1|europe|Spain / إسبانيا / Espagne|1|Madrid / مدريد / Madrid
+gb|1|europe|United Kingdom / المملكة المتحدة / Royaume-Uni|1|London / لندن / Londres
+pt|2|europe|Portugal / البرتغال / Portugal|2|Lisbon / لشبونة / Lisbonne
+be|2|europe|Belgium / بلجيكا / Belgique|2|Brussels / بروكسل / Bruxelles
+nl|2|europe|Netherlands / هولندا / Pays-Bas|2|Amsterdam / أمستردام / Amsterdam
+ch|1|europe|Switzerland / سويسرا / Suisse|3|Bern / برن / Berne
+at|2|europe|Austria / النمسا / Autriche|2|Vienna / فيينا / Vienne
+se|2|europe|Sweden / السويد / Suède|2|Stockholm / ستوكهولم / Stockholm
+no|3|europe|Norway / النرويج / Norvège|2|Oslo / أوسلو / Oslo
+fi|2|europe|Finland / فنلندا / Finlande|3|Helsinki / هلسنكي / Helsinki
+dk|2|europe|Denmark / الدنمارك / Danemark|2|Copenhagen / كوبنهاغن / Copenhague
+gr|2|europe|Greece / اليونان / Grèce|2|Athens / أثينا / Athènes
+ie|3|europe|Ireland / أيرلندا / Irlande|2|Dublin / دبلن / Dublin
+ua|2|europe|Ukraine / أوكرانيا / Ukraine|2|Kyiv / كييف / Kyiv
+hu|3|europe|Hungary / المجر / Hongrie|3|Budapest / بودابست / Budapest
+tr|1|asia|Turkey / تركيا / Turquie|2|Ankara / أنقرة / Ankara
+ru|2|asia|Russia / روسيا / Russie|1|Moscow / موسكو / Moscou
+cn|1|asia|China / الصين / Chine|1|Beijing / بكين / Pékin
+jp|1|asia|Japan / اليابان / Japon|1|Tokyo / طوكيو / Tokyo
+kr|2|asia|South Korea / كوريا الجنوبية / Corée du Sud|2|Seoul / سيول / Séoul
+in|1|asia|India / الهند / Inde|2|New Delhi / نيودلهي / New Delhi
+pk|2|asia|Pakistan / باكستان / Pakistan|3|Islamabad / إسلام أباد / Islamabad
+ir|3|asia|Iran / إيران / Iran|2|Tehran / طهران / Téhéran
+id|3|asia|Indonesia / إندونيسيا / Indonésie|2|-
+my|3|asia|Malaysia / ماليزيا / Malaisie|2|Kuala Lumpur / كوالالمبور / Kuala Lumpur
+th|3|asia|Thailand / تايلاند / Thaïlande|2|Bangkok / بانكوك / Bangkok
+vn|2|asia|Vietnam / فيتنام / Viêt Nam|3|Hanoi / هانوي / Hanoï
+us|1|america|United States / الولايات المتحدة / États-Unis|1|Washington, D.C. / واشنطن / Washington
+ca|1|america|Canada / كندا / Canada|2|Ottawa / أوتاوا / Ottawa
+br|1|america|Brazil / البرازيل / Brésil|2|Brasília / برازيليا / Brasilia
+ar|1|america|Argentina / الأرجنتين / Argentine|2|Buenos Aires / بوينس آيرس / Buenos Aires
+cl|3|america|Chile / تشيلي / Chili|3|Santiago / سانتياغو / Santiago
+cu|3|america|Cuba / كوبا / Cuba|2|Havana / هافانا / La Havane
+jm|3|america|Jamaica / جامايكا / Jamaïque|3|Kingston / كينغستون / Kingston
+co|3|america|Colombia / كولومبيا / Colombie|3|Bogotá / بوغوتا / Bogota
+za|2|africa|South Africa / جنوب أفريقيا / Afrique du Sud|3|-
+ng|2|africa|Nigeria / نيجيريا / Nigeria|3|Abuja / أبوجا / Abuja
+ke|3|africa|Kenya / كينيا / Kenya|2|Nairobi / نيروبي / Nairobi
+et|3|africa|Ethiopia / إثيوبيا / Éthiopie|3|Addis Ababa / أديس أبابا / Addis-Abeba
+gh|3|africa|Ghana / غانا / Ghana|3|Accra / أكرا / Accra
+sn|3|africa|Senegal / السنغال / Sénégal|2|Dakar / داكار / Dakar
+cm|3|africa|Cameroon / الكاميرون / Cameroun|3|Yaoundé / ياوندي / Yaoundé
+au|1|oceania|Australia / أستراليا / Australie|3|Canberra / كانبرا / Canberra

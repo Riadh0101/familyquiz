@@ -1,0 +1,122 @@
+@food
+1 What are raisins made from? / ممّ يُصنع الزبيب؟ / Avec quoi fait-on les raisins secs ?
+= Grapes / العنب / Du raisin
+- Apples / التفاح / Des pommes
+- Cherries / الكرز / Des cerises
+- Dates / التمر / Des dattes
+1 What is cheese made from? / ممّ يُصنع الجبن؟ / Avec quoi fait-on le fromage ?
+= Milk / الحليب / Du lait
+- Flour / الطحين / De la farine
+- Eggs / البيض / Des œufs
+- Rice / الأرز / Du riz
+1 What are French fries made from? / ممّ تُصنع البطاطس المقلية؟ / Avec quoi fait-on les frites ?
+= Potatoes / البطاطا / Des pommes de terre
+- Carrots / الجزر / Des carottes
+- Bread / الخبز / Du pain
+- Corn / الذرة / Du maïs
+1 What is popcorn made from? / ممّ يُصنع الفشار؟ / Avec quoi fait-on le pop-corn ?
+= Corn / الذرة / Du maïs
+- Rice / الأرز / Du riz
+- Sugar / السكر / Du sucre
+- Beans / الفاصوليا / Des haricots
+1 On which tree do dates grow? / على أي شجرة ينمو التمر؟ / Sur quel arbre poussent les dattes ?
+= Palm tree / النخلة / Le palmier
+- Apple tree / شجرة التفاح / Le pommier
+- Olive tree / شجرة الزيتون / L'olivier
+- Pine tree / شجرة الصنوبر / Le pin
+1 Which vegetable makes your eyes cry when you cut it? / أي خضار يجعل عينيك تدمعان عند تقطيعه؟ / Quel légume fait pleurer quand on le coupe ?
+= Onion / البصل / L'oignon
+- Cucumber / الخيار / Le concombre
+- Carrot / الجزر / La carotte
+- Lettuce / الخس / La salade
+1 What is hummus mainly made from? / ما المكوّن الرئيسي للحمص بالطحينة؟ / Quel est l'ingrédient principal du houmous ?
+= Chickpeas / الحمّص الحب / Des pois chiches
+- Lentils / العدس / Des lentilles
+- Potatoes / البطاطا / Des pommes de terre
+- Peanuts / الفول السوداني / Des cacahuètes
+1 Which country does sushi come from? / من أي بلد يأتي السوشي؟ / De quel pays viennent les sushis ?
+= Japan / اليابان / Du Japon
+- Italy / إيطاليا / D'Italie
+- Mexico / المكسيك / Du Mexique
+- Morocco / المغرب / Du Maroc
+1 Which country is famous for pizza and pasta? / أي بلد مشهور بالبيتزا والمعكرونة؟ / Quel pays est célèbre pour la pizza et les pâtes ?
+= Italy / إيطاليا / L'Italie
+- China / الصين / La Chine
+- Germany / ألمانيا / L'Allemagne
+- Egypt / مصر / L'Égypte
+2 Chocolate is made from the beans of which plant? / من بذور أي نبات تُصنع الشوكولاتة؟ / Avec les fèves de quelle plante fait-on le chocolat ?
+= Cocoa / الكاكاو / Le cacao
+- Coffee / البن / Le café
+- Vanilla / الفانيليا / La vanille
+- Sugar cane / قصب السكر / La canne à sucre
+2 What is the most expensive spice in the world? / ما أغلى توابل في العالم؟ / Quelle est l'épice la plus chère du monde ?
+= Saffron / الزعفران / Le safran
+- Pepper / الفلفل الأسود / Le poivre
+- Cinnamon / القرفة / La cannelle
+- Cumin / الكمون / Le cumin
+! It is picked by hand from flowers: three threads in each flower. / يُقطف باليد من الأزهار: ثلاثة خيوط في كل زهرة. / On le cueille à la main : trois filaments par fleur.
+2 Which fruit has its seeds on the outside? / أي فاكهة بذورها من الخارج؟ / Quel fruit a ses graines à l'extérieur ?
+= Strawberry / الفراولة / La fraise
+- Orange / البرتقال / L'orange
+- Watermelon / البطيخ / La pastèque
+- Peach / الخوخ / La pêche
+2 What is the main ingredient of guacamole? / ما المكوّن الرئيسي للغواكامولي؟ / Quel est l'ingrédient principal du guacamole ?
+= Avocado / الأفوكادو / L'avocat
+- Green pepper / الفلفل الأخضر / Le poivron vert
+- Cucumber / الخيار / Le concombre
+- Peas / البازلاء / Les petits pois
+2 What makes bread dough rise? / ما الذي يجعل عجين الخبز ينتفخ؟ / Qu'est-ce qui fait lever la pâte à pain ?
+= Yeast / الخميرة / La levure
+- Salt / الملح / Le sel
+- Oil / الزيت / L'huile
+- Water / الماء / L'eau
+2 Which food can stay good for thousands of years? / أي طعام يمكن أن يبقى صالحاً آلاف السنين؟ / Quel aliment peut se conserver des milliers d'années ?
+= Honey / العسل / Le miel
+- Milk / الحليب / Le lait
+- Bread / الخبز / Le pain
+- Cheese / الجبن / Le fromage
+2 What is couscous traditionally made from? / ممّ يُصنع الكسكس عادةً؟ / Avec quoi fait-on traditionnellement le couscous ?
+= Wheat / القمح / Du blé
+- Rice / الأرز / Du riz
+- Potatoes / البطاطا / Des pommes de terre
+- Chickpeas / الحمّص / Des pois chiches
+2 Which country does paella come from? / من أي بلد تأتي الباييا؟ / De quel pays vient la paella ?
+= Spain / إسبانيا / D'Espagne
+- Portugal / البرتغال / Du Portugal
+- Greece / اليونان / De Grèce
+- Turkey / تركيا / De Turquie
+2 For a scientist, what is a tomato? / ما الطماطم في نظر العلماء؟ / Pour un botaniste, qu'est-ce que la tomate ?
+= A fruit / فاكهة / Un fruit
+- A root / جذر / Une racine
+- A leaf / ورقة / Une feuille
+- A flower / زهرة / Une fleur
+3 Which country grows the most coffee? / أي بلد يزرع أكبر كمية من البن؟ / Quel pays produit le plus de café ?
+= Brazil / البرازيل / Le Brésil
+- Ethiopia / إثيوبيا / L'Éthiopie
+- Italy / إيطاليا / L'Italie
+- Yemen / اليمن / Le Yémen
+3 Vanilla comes from which kind of plant? / من أي نوع من النباتات تأتي الفانيليا؟ / De quel type de plante vient la vanille ?
+= An orchid / زهرة الأوركيد / Une orchidée
+- A rose / الورد / Une rose
+- A cactus / الصبار / Un cactus
+- A palm tree / النخيل / Un palmier
+3 Which nut is used to make marzipan? / أي نوع من المكسرات يُصنع منه المرزبان؟ / Avec quel fruit sec fait-on la pâte d'amande (massepain) ?
+= Almond / اللوز / L'amande
+- Walnut / الجوز / La noix
+- Hazelnut / البندق / La noisette
+- Peanut / الفول السوداني / La cacahuète
+3 What is tofu made from? / ممّ يُصنع التوفو؟ / Avec quoi fait-on le tofu ?
+= Soybeans / فول الصويا / Du soja
+- Milk / الحليب / Du lait
+- Fish / السمك / Du poisson
+- Rice / الأرز / Du riz
+3 After water, what do people drink the most in the world? / بعد الماء، ما أكثر مشروب يُشرب في العالم؟ / Après l'eau, quelle boisson boit-on le plus dans le monde ?
+= Tea / الشاي / Le thé
+- Coffee / القهوة / Le café
+- Orange juice / عصير البرتقال / Le jus d'orange
+- Milk / الحليب / Le lait
+3 Which country makes the most olive oil? / أي بلد ينتج أكبر كمية من زيت الزيتون؟ / Quel pays produit le plus d'huile d'olive ?
+= Spain / إسبانيا / L'Espagne
+- Tunisia / تونس / La Tunisie
+- Greece / اليونان / La Grèce
+- France / فرنسا / La France

@@ -1,0 +1,124 @@
+@sports
+1 How many players of one football team are on the field? / كم لاعباً لفريق كرة القدم الواحد في الملعب؟ / Combien de joueurs d'une équipe de football sont sur le terrain ?
+= 11
+- 7
+- 9
+- 15
+1 How many rings are on the Olympic flag? / كم حلقة على العلم الأولمبي؟ / Combien d'anneaux y a-t-il sur le drapeau olympique ?
+= 5
+- 3
+- 4
+- 7
+! The five rings stand for the five parts of the world joined by sport. / ترمز الحلقات الخمس إلى قارات العالم المتحدة بالرياضة. / Les cinq anneaux représentent les cinq parties du monde réunies par le sport.
+1 Which sport uses a racket and a yellow ball? / أي رياضة تُلعب بمضرب وكرة صفراء؟ / Quel sport se joue avec une raquette et une balle jaune ?
+= Tennis / التنس / Le tennis
+- Football / كرة القدم / Le football
+- Basketball / كرة السلة / Le basket
+- Golf / الغولف / Le golf
+1 Which belt colour is the famous top belt in karate? / ما لون الحزام الأعلى الشهير في الكاراتيه؟ / Quelle est la couleur de la plus célèbre ceinture au karaté ?
+= Black / الأسود / Noire
+- White / الأبيض / Blanche
+- Yellow / الأصفر / Jaune
+- Green / الأخضر / Verte
+1 How long is a normal football match, without extra time? / كم مدة مباراة كرة القدم العادية بدون وقت إضافي؟ / Combien de temps dure un match de football, sans prolongation ?
+= 90 minutes / 90 دقيقة / 90 minutes
+- 60 minutes / 60 دقيقة / 60 minutes
+- 45 minutes / 45 دقيقة / 45 minutes
+- 120 minutes / 120 دقيقة / 120 minutes
+1 In football, what does a red card mean? / ماذا تعني البطاقة الحمراء في كرة القدم؟ / Au football, que signifie un carton rouge ?
+= The player must leave / على اللاعب مغادرة الملعب / Le joueur doit sortir
+- A goal / هدف / Un but
+- A break / استراحة / Une pause
+- The match is over / انتهت المباراة / Le match est fini
+1 Which sport do people do in water? / أي رياضة تُمارس في الماء؟ / Quel sport se pratique dans l'eau ?
+= Swimming / السباحة / La natation
+- Boxing / الملاكمة / La boxe
+- Skiing / التزلج / Le ski
+- Cycling / ركوب الدراجات / Le cyclisme
+2 How many squares are on a chess board? / كم مربعاً على رقعة الشطرنج؟ / Combien de cases a un échiquier ?
+= 64
+- 32
+- 81
+- 100
+2 Which chess piece jumps in the shape of an L? / أي قطعة شطرنج تتحرك على شكل حرف L؟ / Quelle pièce d'échecs se déplace en forme de L ?
+= Knight / الحصان / Le cavalier
+- Bishop / الفيل / Le fou
+- Rook / القلعة / La tour
+- Queen / الوزير / La dame
+2 How many players of one basketball team are on the court? / كم لاعباً لفريق كرة السلة الواحد في الملعب؟ / Combien de joueurs d'une équipe de basket sont sur le terrain ?
+= 5
+- 6
+- 7
+- 11
+2 Which country hosted the football World Cup in 2022? / أي دولة استضافت كأس العالم لكرة القدم 2022؟ / Quel pays a accueilli la Coupe du monde de football 2022 ?
+= Qatar / قطر / Le Qatar
+- Russia / روسيا / La Russie
+- Brazil / البرازيل / Le Brésil
+- South Africa / جنوب أفريقيا / L'Afrique du Sud
+2 Who won the football World Cup in 2022? / من فاز بكأس العالم لكرة القدم 2022؟ / Qui a gagné la Coupe du monde de football 2022 ?
+= Argentina / الأرجنتين / L'Argentine
+- France / فرنسا / La France
+- Brazil / البرازيل / Le Brésil
+- Morocco / المغرب / Le Maroc
+! Morocco was the first African team in a World Cup semi-final. / وكان المغرب أول منتخب أفريقي يبلغ نصف النهائي. / Le Maroc a été la première équipe africaine en demi-finale.
+2 Which country was the first to win the men's football World Cup five times? / أي دولة كانت أول من فاز بكأس العالم للرجال خمس مرات؟ / Quel pays a été le premier à gagner cinq fois la Coupe du monde masculine ?
+= Brazil / البرازيل / Le Brésil
+- Germany / ألمانيا / L'Allemagne
+- Italy / إيطاليا / L'Italie
+- Argentina / الأرجنتين / L'Argentine
+2 About how long is a marathon? / كم تبلغ مسافة الماراثون تقريباً؟ / Quelle est environ la distance d'un marathon ?
+= 42 km / 42 كم / 42 km
+- 10 km / 10 كم / 10 km
+- 21 km / 21 كم / 21 km
+- 100 km / 100 كم / 100 km
+2 In which sport was Muhammad Ali a champion? / في أي رياضة كان محمد علي كلاي بطلاً؟ / Dans quel sport Mohamed Ali était-il champion ?
+= Boxing / الملاكمة / La boxe
+- Judo / الجودو / Le judo
+- Football / كرة القدم / Le football
+- Tennis / التنس / Le tennis
+2 What colour is the leader's jersey in the Tour de France? / ما لون قميص المتصدر في سباق فرنسا للدراجات؟ / Quelle est la couleur du maillot du leader du Tour de France ?
+= Yellow / أصفر / Jaune
+- Blue / أزرق / Bleu
+- Red / أحمر / Rouge
+- White / أبيض / Blanc
+2 How many cards are in a normal deck, without jokers? / كم ورقة في مجموعة ورق اللعب العادية بدون الجوكر؟ / Combien de cartes a un jeu classique complet, sans jokers ?
+= 52
+- 40
+- 48
+- 60
+2 How many pins stand at the start in bowling? / كم قارورة خشبية تُصفّ في لعبة البولينغ؟ / Combien de quilles y a-t-il au départ au bowling ?
+= 10
+- 6
+- 8
+- 12
+2 From which country does judo come? / من أي بلد جاءت رياضة الجودو؟ / De quel pays vient le judo ?
+= Japan / اليابان / Du Japon
+- China / الصين / De Chine
+- Brazil / البرازيل / Du Brésil
+- Russia / روسيا / De Russie
+3 How many players of one volleyball team are on the court? / كم لاعباً لفريق الكرة الطائرة الواحد في الملعب؟ / Combien de joueurs d'une équipe de volley sont sur le terrain ?
+= 6
+- 5
+- 7
+- 9
+3 Opposite sides of a dice always add up to...? / مجموع كل وجهين متقابلين في حجر النرد يساوي...؟ / Les faces opposées d'un dé font toujours un total de... ?
+= 7
+- 6
+- 8
+- 10
+3 In which city were the first modern Olympic Games in 1896? / في أي مدينة أقيمت أول ألعاب أولمبية حديثة سنة 1896؟ / Dans quelle ville ont eu lieu les premiers Jeux olympiques modernes en 1896 ?
+= Athens / أثينا / Athènes
+- Paris / باريس / Paris
+- London / لندن / Londres
+- Berlin / برلين / Berlin
+3 Where did the oldest known form of chess begin? / أين ظهر أقدم شكل معروف للشطرنج؟ / Où est née la plus ancienne forme connue des échecs ?
+= India / الهند / En Inde
+- Russia / روسيا / En Russie
+- Spain / إسبانيا / En Espagne
+- Egypt / مصر / En Égypte
+! It travelled through Persia and the Arab world to Europe. / ثم انتقل عبر بلاد فارس والعالم العربي إلى أوروبا. / Il est passé par la Perse et le monde arabe avant d'arriver en Europe.
+3 Which swimming style is the fastest? / ما أسرع أسلوب في السباحة؟ / Quelle est la nage la plus rapide ?
+= Front crawl / السباحة الحرة (الزحف على البطن) / Le crawl
+- Breaststroke / سباحة الصدر / La brasse
+- Backstroke / سباحة الظهر / Le dos
+- Butterfly / سباحة الفراشة / Le papillon
